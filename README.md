@@ -7,7 +7,7 @@ Briefly is a modern web application that transforms articles, URLs, and text con
 ## Features
 
 *   **Multi-Modal Input:**
-    *   **URL Processing:** Paste a link to any news article. Briefly uses **Gemini 3 Flash** with Google Search Grounding to read, scrape, and summarize the latest content from the web.
+    *   **URL Processing:** Paste a link to any news article. **Briefly** uses **Gemini 3 Flash** with Google Search Grounding to read, scrape, and summarize the latest content from the web.
     *   **Text Input:** Paste raw text directly for instant summarization.
 *   **AI Script Generation:**
     *   Generates cohesive, transition-smooth scripts using **Gemini 3 Flash**.
